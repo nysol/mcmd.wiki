@@ -1,4 +1,5 @@
 Welcome to the mcmd wiki!
+β version
 
 # simple install
 
