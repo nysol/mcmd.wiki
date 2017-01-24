@@ -8,7 +8,7 @@ Welcome to the mcmd wiki!
 
 make
 
-sudo make install
+make install
 
 # necessary
 boost library
