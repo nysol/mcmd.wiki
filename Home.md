@@ -3,7 +3,7 @@ Welcome to the mcmd wiki!
 β version
 
 # simple install
-aclocal ; autoreconf -i ; automake --add-mising
+autoreconf -i ; automake --add-mising
 
 ./configure
 
