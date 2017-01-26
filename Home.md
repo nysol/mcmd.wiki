@@ -1,7 +1,5 @@
 Welcome to the mcmd wiki!
 
-β version
-
 # simple install
 autoreconf -i ; automake --add-mising
 
