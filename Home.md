@@ -1,4 +1,5 @@
 # MCMD(エムコマンド): 大規模なCSVファイルを高速に扱うためのコマンド群
+* [[ニュース]]
 * [[ニュース|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9]]
 * [[概要|https://github.com/nysol/mcmd/wiki/Home/_edit#%E6%A6%82%E8%A6%81]]
 * [[インストール|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB]]
