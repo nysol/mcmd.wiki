@@ -4,7 +4,9 @@
 * [[インストール|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB]]
 * [[チュートリアル|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB]]
 
-* [[参考文献|https://github.com/nysol/mcmd/wiki/Home/_edit#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE]]
+* [[参考資料|https://github.com/nysol/mcmd/wiki/Home/_edit#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE]]
+* [[謝辞|https://github.com/nysol/mcmd/wiki/Home/_edit#%E8%AC%9D%E8%BE%9E]]
+
 # ニュース
 * 2017年4月: version 3.0 リリース (git hub対応)
 
@@ -34,7 +36,7 @@ Mコマンド(MCMDとも表記する)とは、大規模表構造データ(CSV)�
     B,3500
     A,2000
     B,800
-MCMDの全てのコマンドは、終了すれば#END#から始まるメッセージを出力する（エラー終了すると#ERROR#から始まるメッセージが出力される）。 また、moreはファイルの内容をページ送りで表示するコマンドであり、データの内容を示すために利用している。 本マニュアルで用いる例は、全て以上の形式に従って記述されている。
+MCMDの全てのコマンドは、終了すれば#END#から始まるメッセージを出力する（エラー終了すると#ERROR#から始まるメッセージが出力される）。 また、moreはファイルの内容をページ送りで表示するコマンドであり、データの内容を示すために利用している。 
 
 man0.csvデータを利用して、金額を顧客別に合計する例を以下に示す。 msumコマンドでは、man0.csvデータを読み込み(i=)、顧客項目を集計キーにして(k=)、金額項目を合計し(f=)、 結果を出力ファイルoutput.csvに書き込んでいる(0=)。 出力されたCSVの項目名「顧客」に"%0"が付いているが、これはmsumが内部で顧客項目に従って並べ替えをしたことを示すものであり特に気にする必要はない。
 
@@ -111,6 +113,16 @@ man0.csvデータを利用して、金額を顧客別に合計する例を以下
     A,2,1,0,1,0
     B,1,0,2,0,1
 
-# 参考文献
+# 参考資料
+## 論文
+* 中原孝信,中元政一,羽室行信, ビッグデータ解析ツールNYSOL ―性能評価,並列処理,ビジネス応用ケース―, オペレーションズ・リサーチ, vol.61, No1, pp.11-18.
+* Stephane Cheung, Masakazu Nakamoto, and Yukinobu Hamuro, "NYSOL: A User-Centric Framework for Knowledge Discovery in Big Data," International Journal of Knowledge Engineering vol. 1, no. 3, pp. 214-218, 2015.
+## webサイト
+* [[nysolのページ(nysol.jp)|http://www.nysol.jp]]
+* [[nysolのビジネス対応のページ(nysol.biz)|http://www.nysol.biz/]]
 
-[nysol](http://www.nysol.jp)
+## 謝辞
+MCMDの開発の一部には以下に示す研究助成を受けている。
+* JST CREST グラントナンバーJPMJCR1401
+* 統計数理研究所平成27年度公募型共同利用一般研究 1・27-共研-1031
+* JST ERATO 湊離散構造処理系プロジェクト
