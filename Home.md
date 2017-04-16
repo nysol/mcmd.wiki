@@ -1,12 +1,10 @@
 # MCMD(エムコマンド): 大規模なCSVファイルを高速に扱うためのコマンド群
-* [[ニュース]]
-* [[ニュース|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9]]
-* [[概要|https://github.com/nysol/mcmd/wiki/Home/_edit#%E6%A6%82%E8%A6%81]]
-* [[インストール|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB]]
-* [[チュートリアル|https://github.com/nysol/mcmd/wiki/Home/_edit#%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB]]
-
-* [[参考資料|https://github.com/nysol/mcmd/wiki/Home/_edit#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE]]
-* [[謝辞|https://github.com/nysol/mcmd/wiki/Home/_edit#%E8%AC%9D%E8%BE%9E]]
+* [ニュース](#ニュース)
+* [概要](#概要)
+* [インストール](#インストール)
+* [チュートリアル](#チュートリアル)
+* [参考資料](#参考資料)
+* [謝辞](#謝辞)
 
 # ニュース
 * 2017年4月: version 3.0 リリース (git hub対応)
