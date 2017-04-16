@@ -117,8 +117,8 @@ man0.csvデータを利用して、金額を顧客別に合計する例を以下
 * 中原孝信,中元政一,羽室行信, ビッグデータ解析ツールNYSOL ―性能評価,並列処理,ビジネス応用ケース―, オペレーションズ・リサーチ, vol.61, No1, pp.11-18.
 * Stephane Cheung, Masakazu Nakamoto, and Yukinobu Hamuro, "NYSOL: A User-Centric Framework for Knowledge Discovery in Big Data," International Journal of Knowledge Engineering vol. 1, no. 3, pp. 214-218, 2015.
 ## webサイト
-* [[nysolのページ(nysol.jp)|http://www.nysol.jp]]
-* [[nysolのビジネス対応のページ(nysol.biz)|http://www.nysol.biz/]]
+* <a href="http://www.nysol.jp" target="_blank">nysolのページ(nysol.jp)</a>
+* <a href="http://www.nysol.biz/" target="_blank">nysolのビジネス対応のページ</a>
 
 ## 謝辞
 MCMDの開発の一部には以下に示す研究助成を受けている。
