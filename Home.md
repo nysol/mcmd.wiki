@@ -33,7 +33,7 @@ Linux, MacOSX, Bash on Ubuntu on Windows
 以下の通りソースをコンパイルしインストールする。
 
     $ autoreconf -i
-    $ automake --add-mising
+    $ automake --add-missing
     $ ./configure
     $ make
     $ sudo make install
