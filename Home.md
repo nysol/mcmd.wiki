@@ -277,8 +277,8 @@ mcountコマンドは行数をカウントするコマンドである。
 
 # 参考資料
 ## 論文
-* 中原孝信,中元政一,羽室行信, ビッグデータ解析ツールNYSOL ―性能評価,並列処理,ビジネス応用ケース―, オペレーションズ・リサーチ, vol.61, No1, pp.11-18.
-* Stephane Cheung, Masakazu Nakamoto, and Yukinobu Hamuro, "NYSOL: A User-Centric Framework for Knowledge Discovery in Big Data," International Journal of Knowledge Engineering vol. 1, no. 3, pp. 214-218, 2015.
+* [[中原孝信,中元政一,羽室行信, ビッグデータ解析ツールNYSOL ―性能評価,並列処理,ビジネス応用ケース―, オペレーションズ・リサーチ, vol.61, No1, pp.11-18.|http://www.orsj.or.jp/archive2/or61-1/or61_1_11.pdf]]
+* [[Stephane Cheung, Masakazu Nakamoto, and Yukinobu Hamuro, "NYSOL: A User-Centric Framework for Knowledge Discovery in Big Data," International Journal of Knowledge Engineering vol. 1, no. 3, pp. 214-218, 2015.|http://www.ijke.org/show-39-75-1.html]]
 ## webサイト
 * <a href="http://www.nysol.jp" target="_blank">nysolのページ(nysol.jp)</a>
 * <a href="http://www.nysol.biz/" target="_blank">nysolのビジネス対応のページ</a>
