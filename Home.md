@@ -16,27 +16,140 @@ Mコマンド(MCMDとも表記する)とは、大規模表構造データ(CSV)�
 
 ## 要件
 ### 対応OS
-Linux, MacOSX, Bash on Ubuntu on Windows
+MCMDは、Linux, MacOSX, Bash on Ubuntu on Windowsといった、
+代表的なOSでの動作確認はとれている。
+その他にも、UNIX系のOSであれば上記のツールさえあれば利用できるであろう。
+以下に動作が確認できているOSおよびそのバージョン一覧を示す。
+
+* MacOS 10.9.5(Marverics)以上
+* CentOS 7.3 1611
+* Ubuntu 16.04 LTS
+* Bash on Ubuntu on Windows(Windows 10)
 
 ### 必要なライブラリ
+* c++コンパイラ
+* autotools
 * [[boost C++ library|http://www.boost.org/]]
 * [[lib2xml Library|http://xmlsoft.org/]]
 
-## ソースコードの取得
-### ZIPから
-* ソースコード(ZIP)を[[https://github.com/nysol/mcmd]]からダウンロードする。
-* アーカイブを展開し、ソースコードのディレクトリに移動する。
-### gitから
-* MCMDのリポジトリをクローンする git clone https://github.com/nysol/mcmd.git
-* mcmdディレクトリに移動する
 ## コンパイル＆インストール
-以下の通りソースをコンパイルしインストールする。
+### MacOS X
+    ## autotoolsとboostを導入していなければbrew等でインストールする。
+    $ brew install autoconf
+    $ brew install automake
+    $ brew install libtool
+    $ brew install boost
 
+    ## ソースのダウンロード
+    $ git clone https://github.com/nysol/mcmd.git
+    $ cd mcmd
+
+    ## コンパイルとインストール
+    $ aclocal
     $ autoreconf -i
-    $ automake --add-missing
+    $ automake --add-mising
     $ ./configure
     $ make
     $ sudo make install
+
+### CentOS
+    ## autotools,boost,libxml2を導入していなければyum等でインストールする。
+    $ sudo yum update
+    $ sudo yum groupinstall "Development Tools"
+    $ sudo yum install boost-devel
+    $ sudo yum install libxml2-devel
+
+    ## ソースのダウンロード
+    $ git clone https://github.com/nysol/mcmd.git
+    $ cd mcmd
+
+    ## コンパイルとインストール
+    $ aclocal
+    $ autoreconf -i
+    $ ./configure
+    $ make
+    $ sudo make install
+
+### Ubuntu,Bash on Windows
+    ## autotools,boost,libxml2など必要なツールを導入していなければapt-get等でインストールする。
+    $ sudo apt-get update
+    $ sudo apt-get upgrade
+    $ sudo apt-get install build-essential
+    $ sudo apt-get install git
+    $ sudo apt-get install libboost-all-dev
+    $ sudo apt-get install libxml2-dev
+
+    ## ソースのダウンロード
+    $ git clone https://github.com/nysol/mcmd.git
+    $ cd mcmd/
+
+    ## コンパイルとインストール
+    $ aclocal
+    $ autoreconf -i
+    $ ./configure
+    $ make
+    $ sudo make install
+
+    # 共有ライブラリのパス設定
+    # 起動時に毎回設定するのであれば.bash_profileに記載しておく。
+    $ export LD_LIBRARY_PATH=/usr/local/lib
+
+### インストール完了の確認
+各コマンドの利用方法については --help オプションを指定することで簡単なヘルプが表示される。
+以下のようにコマンドヘルプが表示されたらインストールは完了している。
+Ver.2.4からは --help オプションのデフォルトが英語に変更になった為、日本語で出力したい場合は、 --helpl オプショ
+ンを指定すると今まで通りに日本語の簡単なヘルプが出力される。
+また、環境変数に KG_LOCALHELP=true を設定しておくと、 --help で日本語を出力をデフォルトにすることができる。
+
+    $ mcut --help
+    
+    MCUT - SELECT COLUMN
+    
+    Extract the specified column(s). The specified column is removed with -r
+    option.
+
+    Format
+    
+    mcut f= [-r] [-nfni] [i=] [o=] [-assert_diffSize] [-assert_nullin]
+    [-nfn] [-nfno] [-x] [-q] [tmpPath=] [--help] [--helpl] [--version]
+                             :
+                             :
+
+    $ mcut --helpl
+    
+    mcut 項目の選択
+    ===============
+    指定した項目を選択する。
+    -rオプションを付けると、指定した項目を削除する。
+    
+    書式
+    ----
+    mcut f= [-r] [i=] [o=] [-nfn] [-nfno] [-x] [--help]  [--helpl] [--version]
+    
+    パラメータ
+    ----------
+      f=      抜き出す項目名
+              項目名をコロンで区切ることで、出力項目名を変更することができる。
+              ex. f=a:A,b:B
+      -r      項目削除スイッチ
+              f=で指定した項目を削除し、それ以外の項目が抜き出される。
+      -nfni   入力データの１行目を項目名行とみなさない。よって項目番号で指定しなければならない。
+              以下のように、新項目名を組み合わせて指定することで項目名行を追加出力することが可能となる。
+              例）f=0:日付,2:店,3:数量
+                      :
+                      :
+
+また --version にてMCMDのバージョンが表示される。
+このバージョンはコマンド毎のバージョンではなく、MCMD全体のバージョンであることに注意する。
+したがって、全てのコマンドで同じバージョンが表示される。
+
+    $ mcut --version
+    lib Version 1:1:0:0
+
+## インストールが出来ない場合の対処法
+AnacondaをインストールしたOSでは一部、インストールが出来ない問題が確認されおり、
+以下の通り、コマンド検索PATHの順序を変更することでエラーを回避できることが確認されている。
+変更を行った後、各OSで記載されている手順に従ってインストールする。
 
 # チュートリアル
 簡単な例から始めよう。まずはCSVデータがなければ始まらない。MCMDでは、多くの種類のデータセットを出力するためのmdataコマンドを備えている。以下にその利用例を示す。$で始まる行はコマンドラインでの入力を表し、その下に実行結果が示されている。 mdataコマンドは、データセットの種類を引数にとり、標準出力に内容を出力する。 以下の例では、標準出力の内容をリダイレクトしてman0.csvという名前のファイルに出力している。
