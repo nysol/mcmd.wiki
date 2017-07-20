@@ -49,6 +49,7 @@ MCMDは、Linux, MacOSX, Bash on Ubuntu on Windowsといった、
     $ aclocal
     $ autoreconf -i
     $ automake --add-missing
+    $ export LIBRARY_PATH=/usr/local/lib # Sierraにupgradeした場合に必要との報告あり
     $ ./configure
     $ make
     $ sudo make install
@@ -148,9 +149,11 @@ Ver.2.4からは --help オプションのデフォルトが英語に変更に�
     lib Version 1:1:0:0
 
 ## インストールが出来ない場合の対処法
+### Anaconda
 AnacondaをインストールしたOSでは一部、インストールが出来ない問題が確認されおり、
 以下の通り、コマンド検索PATHの順序を変更することでエラーを回避できることが確認されている。
 変更を行った後、各OSで記載されている手順に従ってインストールする。
+### ライブラリパス
 
 # チュートリアル
 簡単な例から始めよう。まずはCSVデータがなければ始まらない。MCMDでは、多くの種類のデータセットを出力するためのmdataコマンドを備えている。以下にその利用例を示す。$で始まる行はコマンドラインでの入力を表し、その下に実行結果が示されている。 mdataコマンドは、データセットの種類を引数にとり、標準出力に内容を出力する。 以下の例では、標準出力の内容をリダイレクトしてman0.csvという名前のファイルに出力している。
