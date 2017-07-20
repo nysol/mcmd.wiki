@@ -48,7 +48,7 @@ MCMDは、Linux, MacOSX, Bash on Ubuntu on Windowsといった、
     ## コンパイルとインストール
     $ aclocal
     $ autoreconf -i
-    $ automake --add-mising
+    $ automake --add-missing
     $ ./configure
     $ make
     $ sudo make install
