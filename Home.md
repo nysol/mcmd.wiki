@@ -93,7 +93,7 @@ MCMDは、Linux, MacOSX, Bash on Ubuntu on Windowsといった、
     $ sudo make install
 
     # 共有ライブラリのパス設定
-    # 起動時に毎回設定するのであれば.bash_profileに記載しておく。
+    # 起動時に毎回設定するのであれば.bash_profileに記載しておく(ログインし直すまでは反映されません)。
     $ export LD_LIBRARY_PATH=/usr/local/lib
 
 ### インストール完了の確認
