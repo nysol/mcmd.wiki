@@ -285,7 +285,8 @@ mcountコマンドは行数をカウントするコマンドである。
 ## webサイト
 * <a href="http://www.nysol.jp" target="_blank">nysolのページ(nysol.jp)</a>
 * <a href="http://www.nysol.biz/" target="_blank">nysolのビジネス対応のページ</a>
-* [MCMD日本語利用マニュアル対応 NYSOL バージョン: Ver. 3.0](https://github.com/nysol/mcmd/files/1332817/mcmd.pdf)
+* [MCMD日本語利用マニュアル　対応 NYSOL バージョン: Ver. 3.0](https://github.com/nysol/mcmd/files/1332817/mcmd.pdf)
+* [MCMD英語利用マニュアル　対応 NYSOL バージョン: Ver. 3.0](https://github.com/nysol/mcmd/files/1332834/mcmd2.pdf)
 ## 謝辞
 MCMDの開発の一部には以下に示す研究助成を受けている。
 * JST CREST グラントナンバーJPMJCR1401
