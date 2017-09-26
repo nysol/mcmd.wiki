@@ -4,7 +4,7 @@
 * [インストール](#インストール)
 * [チュートリアル](#チュートリアル)
 * [参考資料](#参考資料)
-* [[リファレンス・マニュアル|https://docs.google.com/viewer?a=v&pid=sites&srcid=bnlzb2wuanB8cHViMnxneDo3NjIyODMzMDI2NDk3YjM3]]
+* [リファレンス・マニュアル　対応　NYSOLバージョン: Ver. 3.0](https://github.com/nysol/mcmd/files/1332817/mcmd.pdf)
 * [謝辞](#謝辞)
 
 # ニュース
@@ -285,8 +285,6 @@ mcountコマンドは行数をカウントするコマンドである。
 ## webサイト
 * <a href="http://www.nysol.jp" target="_blank">nysolのページ(nysol.jp)</a>
 * <a href="http://www.nysol.biz/" target="_blank">nysolのビジネス対応のページ</a>
-* [MCMD日本語利用マニュアル　対応 NYSOL バージョン: Ver. 3.0](https://github.com/nysol/mcmd/files/1332817/mcmd.pdf)
-* [MCMD英語利用マニュアル　対応 NYSOL バージョン: Ver. 3.0](https://github.com/nysol/mcmd/files/1332834/mcmd2.pdf)
 ## 謝辞
 MCMDの開発の一部には以下に示す研究助成を受けている。
 * JST CREST グラントナンバーJPMJCR1401
