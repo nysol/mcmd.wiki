@@ -15,7 +15,7 @@ Mコマンド(MCMDとも表記する)とは、大規模表構造データ(CSV)�
 
 # リファレンスマニュアル
 * [日本語リファレンス・マニュアル (対応 NYSOL バージョン: Ver. 3.0)](https://github.com/nysol/mcmd/files/1332817/mcmd.pdf) 更新日:2017/09/27
-* [英語リファレンス・マニュアル (対応 NYSOL バージョン: Ver. 3.0)](https://github.com/nysol/mcmd/files/1378240/mcmd2.pdf) 更新日:2017/10/12
+* [英語リファレンス・マニュアル (対応 NYSOL バージョン: Ver. 3.0)](https://github.com/nysol/mcmd/files/1381427/mcmd2.pdf) 更新日:2017/10/13
 
 # インストール
 
